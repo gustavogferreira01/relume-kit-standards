@@ -8,6 +8,10 @@ main{
     display: flex;
     justify-content: center;
     align-items: center;
+
+    background-image: url("../assents/images/fundo\ png.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 aside {
     display: flex;;
